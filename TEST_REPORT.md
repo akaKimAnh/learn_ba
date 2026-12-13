@@ -458,3 +458,10 @@ Verified the existing public `akaKimAnh/learn_ba` repository was empty before pu
 | Published file scope | Queried the remote Git tree for commit `35a998d`; it contains the bootstrap README, the roadmap workflow and exactly five static release files. |
 | GitHub Actions | Run `49091571977` passed deployment and the file/count checks. GitHub annotated the workflow with a Node 20 action runtime deprecation warning. |
 | Published Chromium | Passed the same checks at 375 px and 1280 px over HTTPS at [BA With Love](https://akakimanh.github.io/learn_ba/). The Pages API confirmed the URL, workflow source and HTTPS enforcement. |
+
+## Full application release preparation
+
+- The local content validator, lint, formatting, strict typecheck, 16 domain checks, production build, offline artifact and all 45 Playwright tests passed. The full local run took 3.6 minutes for Playwright.
+- The production build was served under `/learn_ba/`. Chromium succeeded at 375 px and 1280 px when clicking the first lesson, switching languages, reloading the saved section, and opening lessons offline. The manifest matched the subpath. Visual inspection covered the mobile classroom. Chromium reported no installability errors. A manual installation was not performed.
+- The staged files were reviewed for release scope and scanned for common credentials, local machine paths and learner-backup files. The initial HTTPS push failed with HTTP 400. Retrying with a larger Git HTTP send buffer succeeded.
+- The first GitHub Actions build, run `49091997262`, failed at `npm ci` because the lockfile omitted transitive packages and platform binaries needed by the runner. Regenerated the lockfile with npm 10 from a clean directory and verified it with an npm 10 clean-install dry run. Confirmed the Linux Rollup package and registry integrity records in the regenerated lockfile.
