@@ -1,0 +1,638 @@
+{
+  "web": {
+    "title": "MDN · How the web works",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"
+  },
+  "client": {
+    "title": "MDN · Client-server overview",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview"
+  },
+  "http": {
+    "title": "MDN · HTTP",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+  },
+  "ba": {
+    "title": "IIBA · The Business Analysis Core Concept Model",
+    "url": "https://www.iiba.org/knowledgehub/the-business-analysis-standard/2-understanding-business-analysis/2-2-a-model-for-effective-analysis-baccm/"
+  },
+  "scrum": {
+    "title": "Scrum Guides · The 2020 Scrum Guide",
+    "url": "https://scrumguides.org/scrum-guide.html"
+  },
+  "agile": {
+    "title": "Manifesto for Agile Software Development",
+    "url": "https://agilemanifesto.org/"
+  },
+  "bpmn": {
+    "title": "OMG · BPMN 2.0.2",
+    "url": "https://www.omg.org/spec/BPMN/"
+  },
+  "uml": {
+    "title": "OMG · UML 2.5.1",
+    "url": "https://www.omg.org/spec/UML/"
+  },
+  "openapi": {
+    "title": "OpenAPI Initiative · OpenAPI Specification",
+    "url": "https://spec.openapis.org/oas/latest.html"
+  },
+  "sqlite": {
+    "title": "SQLite · SELECT",
+    "url": "https://sqlite.org/lang_select.html"
+  },
+  "postman": {
+    "title": "Postman · Sending requests",
+    "url": "https://learning.postman.com/docs/use/send-requests/requests/"
+  },
+  "istqb": {
+    "title": "ISTQB · CTFL v4.0",
+    "url": "https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/"
+  },
+  "ba-definition": {
+    "title": "IIBA · Defining Business Analysis",
+    "url": "https://www.iiba.org/knowledgehub/the-business-analysis-standard/2-understanding-business-analysis/2-1-defining-business-analysis/"
+  },
+  "ba-roles": {
+    "title": "IIBA · Who Performs Business Analysis",
+    "url": "https://www.iiba.org/knowledgehub/the-business-analysis-standard/4-implementing-business-analysis/4-1-who-performs-business-analysis/"
+  },
+  "ba-tasks": {
+    "title": "IIBA · Introducing Business Analysis Tasks",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-standard/4-tasks-and-knowledge-areas/introducing-business-analysis-tasks/"
+  },
+  "ba-elicitation": {
+    "title": "IIBA · Elicitation and Collaboration",
+    "url": "https://www.iiba.org/knowledgehub/the-business-analysis-standard/5-applying-business-analysis-tasks/5-3-business-analysis-knowledge-areas/elicitation-and-collaboration/"
+  },
+  "ba-areas": {
+    "title": "IIBA · Business Analysis Knowledge Areas",
+    "url": "https://www.iiba.org/knowledgehub/the-business-analysis-standard/5-applying-business-analysis-tasks/5-3-business-analysis-knowledge-areas/"
+  },
+  "ba-stakeholders": {
+    "title": "IIBA · BABOK Guide, Stakeholders",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/2-business-analysis-key-concepts/2-4-stakeholders/"
+  },
+  "sqlite-tables": {
+    "title": "SQLite · CREATE TABLE",
+    "url": "https://www.sqlite.org/lang_createtable.html"
+  },
+  "computer-basics": {
+    "title": "LearnFree · Computer Basics",
+    "url": "https://www.learnfree.org/series/computer-basics"
+  },
+  "ba-ethics": {
+    "title": "IIBA · Code of Ethical Conduct and Professional Standards",
+    "url": "https://www.iiba.org/globalassets/documents/terms-conditions-codes-of-conduct/certification-code-of-ethical-conduct-and-professional-standards.pdf"
+  },
+  "sdlc": {
+    "title": "IBM · Software development life cycle (SDLC)",
+    "url": "https://www.ibm.com/think/topics/sdlc"
+  },
+  "waterfall": {
+    "title": "Atlassian · Waterfall methodology",
+    "url": "https://www.atlassian.com/agile/project-management/waterfall-methodology"
+  },
+  "agile-principles": {
+    "title": "Agile Manifesto · Twelve principles",
+    "url": "https://agilemanifesto.org/principles.html"
+  },
+  "kanban-guide": {
+    "title": "Kanban Guides · The Kanban Guide (May 2025)",
+    "url": "https://kanbanguides.org/the-kanban-guide/2025.5/"
+  },
+  "asq-problem": {
+    "title": "ASQ · What Is Problem Solving?",
+    "url": "https://asq.org/quality-resources/problem-solving"
+  },
+  "asq-whys": {
+    "title": "ASQ · Five Whys and Five Hows",
+    "url": "https://asq.org/quality-resources/five-whys"
+  },
+  "asq-fishbone": {
+    "title": "ASQ · Ishikawa / Fishbone Diagram",
+    "url": "https://asq.org/quality-resources/fishbone"
+  },
+  "ba-strategy": {
+    "title": "IIBA · Strategy Analysis",
+    "url": "https://www.iiba.org/knowledgehub/the-business-analysis-standard/5-applying-business-analysis-tasks/5-3-business-analysis-knowledge-areas/strategy-analysis/"
+  },
+  "ba-current-state": {
+    "title": "IIBA · Analyze Current State",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/6-strategy-analysis/6-1-analyze-current-state/"
+  },
+  "ba-kpi": {
+    "title": "IIBA · Metrics and Key Performance Indicators",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/10-techniques/10-28-metrics-and-key-performance-indicators-kpis/"
+  },
+  "smart-goals": {
+    "title": "CDC · SMART Framework",
+    "url": "https://www.cdc.gov/youth-advisory-councils/action-plans/smart-framework.html"
+  },
+  "ba-swot": {
+    "title": "IIBA · See the Whole, SWOT Analysis",
+    "url": "https://www.iiba.org/contentassets/b7feb68a7dc0439989915e12cc28c667/see-the-whole-insight.pdf#page=6"
+  },
+  "ba-case": {
+    "title": "IIBA · Business Analysis Technique: Business Case",
+    "url": "https://www.iiba.org/contentassets/238c067452c443c0965781dbd5e6615e/business-case--insight.pdf#page=2"
+  },
+  "babok-glossary": {
+    "title": "IIBA · BABOK Guide Glossary",
+    "url": "https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/glossary/"
+  },
+  "ba-evidence": {
+    "title": "IIBA · The Way to Think About Business Analysis",
+    "url": "https://www.iiba.org/knowledgehub/the-business-analysis-standard/3-mindset-for-effective-business-analysis/3-2-the-way-to-think-about-business-analysis/"
+  },
+  "jira-create": {
+    "title": "Atlassian · Create a Jira work item",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/create-a-work-item-and-a-subtask/"
+  },
+  "jira-link": {
+    "title": "Atlassian · Link Jira work items",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/link-issues/"
+  },
+  "figma-frames": {
+    "title": "Figma Learn · Frames in Figma Design",
+    "url": "https://help.figma.com/hc/en-us/articles/360041539473-Frames-in-Figma-Design"
+  },
+  "figma-connect": {
+    "title": "Figma Learn · Connect your prototype",
+    "url": "https://help.figma.com/hc/en-us/articles/360040315773-Connect-your-prototype"
+  },
+  "postman-echo": {
+    "title": "Postman Docs · Test requests with Echo",
+    "url": "https://learning.postman.com/docs/reference/developer-resources/echo-api"
+  },
+  "postman-request": {
+    "title": "Postman Docs · Send a request",
+    "url": "https://learning.postman.com/docs/use/send-requests/create-requests/request-basics/"
+  },
+  "ba-stakeholder-map": {
+    "title": "IIBA · Stakeholder List, Map, or Personas",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/10-techniques/10-43-stakeholder--list-map-or-personas/"
+  },
+  "ba-engagement": {
+    "title": "IIBA · Engaging Stakeholders in Elicitation and Collaboration",
+    "url": "https://www.iiba.org/professional-development/knowledge-centre/articles/engaging-stakeholders-in-elicitation-and-collaboration"
+  },
+  "ba-preparing": {
+    "title": "IIBA · Prepare for Elicitation (task card)",
+    "url": "https://www.iiba.org/contentassets/e3424d8525dd4ffeb027e61f49f53117/task-card-prepare-for-elicitation.pdf"
+  },
+  "ba-interview": {
+    "title": "IIBA · BABOK Guide, Interviews",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/10-techniques/10-25-interviews/"
+  },
+  "ba-observation": {
+    "title": "IIBA · BABOK Guide, Observation",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/10-techniques/10-31-observation/"
+  },
+  "ba-document-analysis": {
+    "title": "IIBA · BABOK Guide, Document Analysis",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/10-techniques/10-18-document-analysis/"
+  },
+  "ba-survey": {
+    "title": "IIBA · BABOK Guide, Survey or Questionnaire",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/10-techniques/10-45-survey-or-questionnaire/"
+  },
+  "ba-workshops": {
+    "title": "IIBA · BABOK Guide, Workshops",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/10-techniques/10-50-workshops/"
+  },
+  "ba-requirement-types": {
+    "title": "IIBA · Understanding Requirements and Designs",
+    "url": "https://www.iiba.org/knowledgehub/the-business-analysis-standard/4-implementing-business-analysis/4-4-understanding-requirements-and-designs/"
+  },
+  "ba-verify": {
+    "title": "IIBA · Verify Requirements",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/7-requirements-analysis-and-design-definition/7-2-verify-requirements/"
+  },
+  "forms-create": {
+    "title": "Google Forms · How to use Google Forms",
+    "url": "https://support.google.com/docs/answer/6281888?hl=en"
+  },
+  "figjam-sticky": {
+    "title": "Figma · Sticky notes in FigJam",
+    "url": "https://help.figma.com/hc/en-us/articles/1500004414322-Sticky-notes-in-FigJam"
+  },
+  "ba-rules": {
+    "title": "IIBA · BABOK Guide, Business Rules Analysis",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/10-techniques/10-9-business-rules-analysis/"
+  },
+  "ba-glossary": {
+    "title": "IIBA · BABOK Guide Glossary",
+    "url": "https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/glossary/"
+  },
+  "ba-validate": {
+    "title": "IIBA · Validate Requirements",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/7-requirements-analysis-and-design-definition/7-3-validate-requirements/"
+  },
+  "ba-life-cycle": {
+    "title": "IIBA · Requirements and Designs Life Cycle Management",
+    "url": "https://www.iiba.org/knowledgehub/the-business-analysis-standard/5-applying-business-analysis-tasks/5-3-business-analysis-knowledge-areas/requirements-and-designs-life-cycle-management/"
+  },
+  "abc-moscow": {
+    "title": "Agile Business Consortium · What Is MoSCoW Prioritization?",
+    "url": "https://www.agilebusiness.org/resource/what-is-moscow-prioritization/"
+  },
+  "asq-sipoc": {
+    "title": "ASQ · SIPOC+CM Diagram",
+    "url": "https://asq.org/quality-resources/sipoc/"
+  },
+  "asq-flowchart": {
+    "title": "ASQ · Flowchart",
+    "url": "https://asq.org/quality-resources/flowchart"
+  },
+  "ibm-uml": {
+    "title": "IBM · An Introduction to the Unified Modeling Language",
+    "url": "https://developer.ibm.com/articles/an-introduction-to-uml/"
+  },
+  "ibm-uml-boundary": {
+    "title": "IBM · Defining the Boundaries of a System",
+    "url": "https://www.ibm.com/docs/en/rsas/7.5.0?topic=diagrams-defining-boundaries-system"
+  },
+  "ibm-usecase": {
+    "title": "IBM · Use-Case Diagrams",
+    "url": "https://www.ibm.com/docs/en/dma?topic=diagrams-use-case"
+  },
+  "ibm-include": {
+    "title": "IBM · Include Relationships",
+    "url": "https://www.ibm.com/docs/en/dma?topic=diagrams-include-relationships"
+  },
+  "ibm-extend": {
+    "title": "IBM · Extend Relationships",
+    "url": "https://www.ibm.com/docs/en/dma?topic=diagrams-extend-relationships"
+  },
+  "ibm-usecase-spec": {
+    "title": "IBM · Use Case Specification Outline",
+    "url": "https://www.ibm.com/docs/en/engineering-lifecycle-management-suite/doors-next/7.1.0?topic=cases-use-case-specification-outline"
+  },
+  "iiba-usecases": {
+    "title": "IIBA · Use Cases and Scenarios",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/10-techniques/10-47-use-cases-and-scenarios/"
+  },
+  "ibm-activity-nodes": {
+    "title": "IBM · UML Activity Control Nodes",
+    "url": "https://www.ibm.com/docs/en/dma?topic=diagrams-control-nodes"
+  },
+  "ibm-activity-partitions": {
+    "title": "IBM · Activity Partitions",
+    "url": "https://www.ibm.com/docs/en/dma?topic=diagrams-partitions"
+  },
+  "ibm-sequence": {
+    "title": "IBM · UML Sequence Diagrams",
+    "url": "https://www.ibm.com/docs/en/dma?topic=diagrams-sequence"
+  },
+  "ibm-sequence-elements": {
+    "title": "IBM · Populating Sequence Diagrams",
+    "url": "https://www.ibm.com/docs/en/dma?topic=diagrams-populating-sequence"
+  },
+  "ibm-state-machines": {
+    "title": "IBM · UML State Machines",
+    "url": "https://www.ibm.com/docs/en/dma?topic=diagrams-state-machines"
+  },
+  "ibm-uml-transitions": {
+    "title": "IBM · Creating Transitions Between States",
+    "url": "https://www.ibm.com/docs/en/dma?topic=diagrams-creating-transitions-between-states"
+  },
+  "ibm-class": {
+    "title": "IBM · The UML 2 Class Diagram",
+    "url": "https://developer.ibm.com/articles/the-class-diagram/"
+  },
+  "ibm-multiplicity": {
+    "title": "IBM · Model Element Properties and Multiplicity",
+    "url": "https://www.ibm.com/docs/en/dma?topic=elements-model-element-properties"
+  },
+  "ibm-erd": {
+    "title": "IBM · Entity Relationship Diagrams",
+    "url": "https://www.ibm.com/think/topics/entity-relationship-diagram"
+  },
+  "postgres-constraints": {
+    "title": "PostgreSQL 18 · Constraints",
+    "url": "https://www.postgresql.org/docs/18/ddl-constraints.html"
+  },
+  "iiba-dfd": {
+    "title": "IIBA · Data Flow Diagrams",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/10-techniques/10-13-data-flow-diagrams/"
+  },
+  "ibm-dfd": {
+    "title": "IBM · What Is a Data Flow Diagram?",
+    "url": "https://www.ibm.com/think/topics/data-flow-diagram"
+  },
+  "atlassian-brd": {
+    "title": "Atlassian · Business Requirements Document",
+    "url": "https://www.atlassian.com/software/confluence/resources/guides/how-to/business-requirements"
+  },
+  "iiba-requirements-documenting": {
+    "title": "IIBA · Requirements Documenting: The Foundation of a Project’s Success",
+    "url": "https://www.iiba.org/business-analysis-blogs/requirements-documenting--the-foundation-of-a-projects-success/"
+  },
+  "iso-requirements": {
+    "title": "ISO/IEC/IEEE 29148:2018 · Requirements Engineering (public preview)",
+    "url": "https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso-iec-ieee%3A29148%3Aed-2%3Av1%3Aen"
+  },
+  "atlassian-prd": {
+    "title": "Atlassian · How to Create a Product Requirements Document",
+    "url": "https://www.atlassian.com/agile/product-management/requirements"
+  },
+  "istqb-decision-table": {
+    "title": "ISTQB · CTFL Syllabus v4.0.1, Decision Table Testing",
+    "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=41"
+  },
+  "user-stories": {
+    "title": "Agile Alliance · User Stories",
+    "url": "https://agilealliance.org/glossary/user-stories/"
+  },
+  "invest-wake": {
+    "title": "Bill Wake · INVEST in Good Stories, and SMART Tasks",
+    "url": "https://xp123.com/invest-in-good-stories-and-smart-tasks/"
+  },
+  "gherkin-reference": {
+    "title": "Cucumber · Gherkin Reference",
+    "url": "https://cucumber.io/docs/gherkin/reference/"
+  },
+  "istqb-test-traceability": {
+    "title": "ISTQB · CTFL Syllabus v4.0.1, Traceability Between the Test Basis and Testware",
+    "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=20"
+  },
+  "usgs-data-dictionaries": {
+    "title": "USGS · Data Dictionaries",
+    "url": "https://www.usgs.gov/data-management/data-dictionaries"
+  },
+  "confluence-meeting-notes": {
+    "title": "Atlassian · Meeting Minutes Template",
+    "url": "https://www.atlassian.com/software/confluence/templates/meeting-notes/"
+  },
+  "confluence-version-history": {
+    "title": "Atlassian · Create, Update, and Manage Written Content",
+    "url": "https://support.atlassian.com/confluence-cloud/docs/create-edit-and-publish-a-page/"
+  },
+  "rest-fielding": {
+    "title": "Roy Fielding · Representational State Transfer",
+    "url": "https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm"
+  },
+  "mdn-methods": {
+    "title": "MDN · HTTP Request Methods",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods"
+  },
+  "mdn-status": {
+    "title": "MDN · HTTP Response Status Codes",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status"
+  },
+  "mdn-http-overview": {
+    "title": "MDN · Overview of HTTP",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+  },
+  "json-rfc": {
+    "title": "RFC 8259 · The JSON Data Interchange Format",
+    "url": "https://www.rfc-editor.org/rfc/rfc8259"
+  },
+  "xml-w3c": {
+    "title": "W3C · Extensible Markup Language (XML) 1.0",
+    "url": "https://www.w3.org/TR/xml/"
+  },
+  "openapi-311": {
+    "title": "OpenAPI Initiative · OpenAPI Specification v3.1.1",
+    "url": "https://spec.openapis.org/oas/v3.1.1.html"
+  },
+  "swagger-ui": {
+    "title": "SmartBear · Swagger UI",
+    "url": "https://swagger.io/open-source/swagger-ui/"
+  },
+  "pg-table-basics": {
+    "title": "PostgreSQL · Table Basics",
+    "url": "https://www.postgresql.org/docs/current/ddl-basics.html"
+  },
+  "pg-keys": {
+    "title": "PostgreSQL · Constraints",
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html"
+  },
+  "jwt-rfc": {
+    "title": "RFC 7519 · JSON Web Token",
+    "url": "https://www.rfc-editor.org/rfc/rfc7519"
+  },
+  "oauth-bcp": {
+    "title": "RFC 9700 · Best Current Practice for OAuth 2.0 Security",
+    "url": "https://www.rfc-editor.org/rfc/rfc9700"
+  },
+  "oidc-core": {
+    "title": "OpenID Foundation · OpenID Connect Core 1.0",
+    "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  },
+  "rfc3339": {
+    "title": "RFC 3339 · Date and Time on the Internet: Timestamps",
+    "url": "https://www.rfc-editor.org/rfc/rfc3339"
+  },
+  "bis-cpmi-glossary": {
+    "title": "BIS · CPMI glossary",
+    "url": "https://www.bis.org/committees/cpmi/glossary"
+  },
+  "fednow-return-reference": {
+    "title": "Federal Reserve Financial Services · FedNow Operating Procedures v3.2, §15.2 Payment Return",
+    "url": "https://frbservices.org/wp-content/uploads/062425-fednow-service-operating-procedures.pdf#page=82"
+  },
+  "stripe-idempotent": {
+    "title": "Stripe Docs · Idempotent requests",
+    "url": "https://docs.stripe.com/api/idempotent_requests"
+  },
+  "stripe-webhooks": {
+    "title": "Stripe Docs · Webhooks",
+    "url": "https://docs.stripe.com/webhooks"
+  },
+  "github-webhooks": {
+    "title": "GitHub Docs · About Webhooks",
+    "url": "https://docs.github.com/en/webhooks/about-webhooks"
+  },
+  "owasp-authorization": {
+    "title": "OWASP · Authorization Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+  },
+  "owasp-log": {
+    "title": "OWASP · Logging Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html"
+  },
+  "stanford-design-bootleg": {
+    "title": "Stanford d.school · Design Thinking Bootleg",
+    "url": "https://dschool.stanford.edu/tools/design-thinking-bootleg"
+  },
+  "govuk-research-round": {
+    "title": "GOV.UK Service Manual · Plan a Round of User Research",
+    "url": "https://www.gov.uk/service-manual/user-research/plan-round-of-user-research"
+  },
+  "govuk-research-consent": {
+    "title": "GOV.UK Service Manual · Getting Informed Consent for User Research",
+    "url": "https://www.gov.uk/service-manual/user-research/getting-users-consent-for-research"
+  },
+  "govuk-context": {
+    "title": "GOV.UK Service Manual · Contextual Research and Observation",
+    "url": "https://www.gov.uk/service-manual/user-research/contextual-research-and-observation"
+  },
+  "nng-empathy-map": {
+    "title": "Nielsen Norman Group · Empathy Mapping",
+    "url": "https://www.nngroup.com/articles/empathy-mapping/"
+  },
+  "govuk-experience-map": {
+    "title": "GOV.UK Service Manual · Creating an Experience Map",
+    "url": "https://www.gov.uk/service-manual/user-research/creating-an-experience-map"
+  },
+  "digital-gov-journeys": {
+    "title": "Digital.gov · Map Your Users’ and System’s Journeys",
+    "url": "https://digital.gov/guides/research-collaboration/user-needs/journeys"
+  },
+  "nng-ia": {
+    "title": "Nielsen Norman Group · Information Architecture Study Guide",
+    "url": "https://www.nngroup.com/articles/ia-study-guide/"
+  },
+  "govuk-prototyping": {
+    "title": "GOV.UK Service Manual · Making Prototypes",
+    "url": "https://www.gov.uk/service-manual/design/making-prototypes"
+  },
+  "govuk-usability": {
+    "title": "GOV.UK Service Manual · Using Moderated Usability Testing",
+    "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing"
+  },
+  "wcag-keyboard": {
+    "title": "W3C WAI · Understanding WCAG 2.2 Keyboard (2.1.1)",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html"
+  },
+  "wcag-status-messages": {
+    "title": "W3C WAI · Understanding WCAG 2.2 Status Messages (4.1.3)",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html"
+  },
+  "wcag-overview": {
+    "title": "W3C WAI · WCAG 2 Overview",
+    "url": "https://www.w3.org/WAI/standards-guidelines/wcag/"
+  },
+  "agile-alliance-mvp": {
+    "title": "Agile Alliance · Minimum Viable Product",
+    "url": "https://agilealliance.org/glossary/mvp/"
+  },
+  "govuk-discovery": {
+    "title": "GOV.UK Service Manual · How the Discovery Phase Works",
+    "url": "https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works"
+  },
+  "istqb-ep-bva": {
+    "title": "ISTQB · Equivalence Partitioning and Boundary Value Analysis",
+    "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=40"
+  },
+  "istqb-defect-management": {
+    "title": "ISTQB Certified Tester Foundation Level Syllabus v4.0.1 — Defect Management",
+    "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=56"
+  },
+  "jira-update-details": {
+    "title": "Atlassian Support · Update a Work Item’s Details",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/update-a-work-items-details/"
+  },
+  "istqb-acceptance-testing": {
+    "title": "ISTQB · Acceptance Testing Syllabus, Collaborative Acceptance Testing",
+    "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB-CT-AcT_Syllabus_v1.0_2019.pdf#page=30"
+  },
+  "azure-safe-deployments": {
+    "title": "Microsoft Learn · Architecture Strategies for Safe Deployment Practices",
+    "url": "https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/safe-deployments"
+  },
+  "govuk-service-success": {
+    "title": "GOV.UK Service Manual · Measuring the Success of Your Service",
+    "url": "https://www.gov.uk/service-manual/measuring-success/measuring-the-success-of-your-service"
+  },
+  "atlassian-project-charter": {
+    "title": "Atlassian · Project Charter Guide",
+    "url": "https://www.atlassian.com/work-management/project-management/project-planning/project-charter"
+  },
+  "confluence-project-kickoff": {
+    "title": "Atlassian · Confluence Project Kickoff Template",
+    "url": "https://www.atlassian.com/software/confluence/templates/project-kickoff"
+  },
+  "ba-specify-model": {
+    "title": "IIBA · Specify and Model Requirements",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/7-requirements-analysis-and-design-definition/7-1--specify-and-model-requirements/"
+  },
+  "ba-assess-change": {
+    "title": "IIBA · Assess Requirement and Design Changes",
+    "url": "https://www.iiba.org/contentassets/148b69ad11e24a43aafeb9b4cd192299/task-card-assess-req-and-designs-changes.pdf#page=1"
+  },
+  "ba-future-state": {
+    "title": "IIBA · Define Future State",
+    "url": "https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/6-strategy-analysis/6-2-define-future-state/"
+  },
+  "pon-principled-negotiation": {
+    "title": "Harvard Law School Program on Negotiation · Using Principled Negotiation to Resolve Disagreements",
+    "url": "https://www.pon.harvard.edu/daily/dispute-resolution/principled-negotiation-resolve-disagreements/"
+  },
+  "pon-seven-elements": {
+    "title": "Harvard Law School Program on Negotiation · What Is Negotiation? Seven Elements of Successful Negotiation",
+    "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/what-is-negotiation/"
+  },
+  "govuk-orange-book": {
+    "title": "HM Treasury · The Orange Book: Management of Risk",
+    "url": "https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts"
+  },
+  "green-book-appraisal": {
+    "title": "HM Treasury · The Green Book 2026, Appraisal and Sensitivity Analysis",
+    "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026"
+  },
+  "ba-trace-requirements": {
+    "title": "IIBA · Trace Requirements and Designs",
+    "url": "https://www.iiba.org/contentassets/7d0078edc4b842649ce8f91f1155268f/all-task-cards-req-and-designs-life-cycle-mgmt.pdf#page=1"
+  },
+  "govuk-data-ownership": {
+    "title": "GOV.UK · Data Ownership Model",
+    "url": "https://www.gov.uk/government/publications/data-ownership-in-government/data-ownership-model"
+  },
+  "iiba-mentorship": {
+    "title": "IIBA Calgary Chapter · Mentorship Program",
+    "url": "https://calgary.iiba.org/page/mentorship-1"
+  },
+  "ba-change-strategy": {
+    "title": "IIBA · Define Change Strategy",
+    "url": "https://www.iiba.org/globalassets/business-analysis-resources/the-business-analysis-standard/files/the-business-analysis-standard.pdf#page=45"
+  },
+  "iiba-competency-model": {
+    "title": "IIBA · Business Analysis Competency Model",
+    "url": "https://www.iiba.org/professional-development/business-analysis-competency-model"
+  },
+  "sfia-business-analysis": {
+    "title": "SFIA 9 · Business Situation Analysis",
+    "url": "https://sfia-online.org/en/sfia-9/skills/business-situation-analysis"
+  },
+  "harvard-resumes": {
+    "title": "Harvard Mignone Center for Career Success · Create Impactful Resumes and Cover Letters",
+    "url": "https://careerservices.fas.harvard.edu/resources/hes-create-impactful-resumes-and-cover-letters/"
+  },
+  "iiba-show-skills": {
+    "title": "IIBA · How to Show Your Business Analysis Skills Before You Have the Experience",
+    "url": "https://www.iiba.org/business-analysis-blogs/how-to-show-your-business-analysis-skills-before-you-have-the-experience/"
+  },
+  "iiba-portfolio": {
+    "title": "IIBA · 5 Ways to Gain Business Analysis Experience",
+    "url": "https://production.iiba.org/business-analysis-blogs/5-ways-to-gain-business-analysis-experience-and-jumpstart-your-career/"
+  },
+  "uva-portfolio": {
+    "title": "University of Virginia Career Center · How to Build Tech Skills Without Work Experience",
+    "url": "https://career.virginia.edu/blog/2025/02/03/how-to-get-into-tech-with-no-experience/"
+  },
+  "ncs-star": {
+    "title": "National Careers Service · The STAR Method",
+    "url": "https://nationalcareers.service.gov.uk/careers-advice/interview-advice/the-star-method"
+  },
+  "harvard-interviewing": {
+    "title": "Harvard Mignone Center for Career Success · Interviewing",
+    "url": "https://careerservices.fas.harvard.edu/resources/interviewing/"
+  },
+  "mdn-created": {
+    "title": "MDN · 201 Created",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/201"
+  },
+  "mdn-conflict": {
+    "title": "MDN · 409 Conflict",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/409"
+  },
+  "bc-email-order": {
+    "title": "British Council LearnEnglish · Unit 7: Organising your writing",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/business/english-emails/unit-7-organising-your-writing"
+  },
+  "ba-task-cards": {
+    "title": "IIBA · The Business Analysis Standard, Task Card Structure",
+    "url": "https://www.iiba.org/knowledgehub/the-business-analysis-standard/5-applying-business-analysis-tasks/5-2-task-card-structure/"
+  }
+}

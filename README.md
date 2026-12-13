@@ -2,6 +2,8 @@
 
 Every expert was once a beginner.
 
+[Mở lộ trình học](https://akakimanh.github.io/learn_ba/#/roadmap) · [Hướng dẫn sử dụng bằng tiếng Việt](docs/HUONG_DAN_SU_DUNG.md)
+
 BA With Love is a browser-local learning app for Vietnamese-speaking beginners. The current release is a partial implementation. It includes the IT, BA foundations, delivery, business thinking and elicitation levels, plus the requirements level, eleven process modeling lessons, twelve system modeling lessons, eleven BA documentation lessons, sixteen technical BA lessons, ten product and UX lessons, ten testing and delivery lessons, ten project-practice lessons, ten advanced BA lessons, twelve career and capstone lessons, 15 level exams and a comprehensive final exam in 32 forms, 123 guided tool exercises, and practice labs including collaborative BPMN, four UML views, ERD and offline SQLite, ten fictional projects (including Mạch Nước and the Đèn Giấy capstone), fifty scripted workplace scenarios, a seven-task intern workflow with saved inbox and evidence notes, and a review workflow. The mint journey map connects all fifteen stages, includes the original rabbit mascot and links directly to the next eligible lesson. [Current coverage](CONTENT_COVERAGE.md)
 
 ## Run locally
@@ -44,5 +46,3 @@ Add a stable ID to the curriculum map before writing a lesson. Store Vietnamese 
 - [Architecture](docs/ARCHITECTURE.md)
 - [GitHub Pages deployment](DEPLOYMENT.md)
 - [Test results](TEST_REPORT.md)
-
-# learn_ba

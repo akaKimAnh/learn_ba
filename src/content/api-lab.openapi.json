@@ -1,0 +1,261 @@
+{
+  "openapi": "3.1.1",
+  "info": {
+    "title": "BA With Love · Trà Mây demo contract",
+    "version": "1.0.0",
+    "description": "Fictional contract for an in-browser simulation. The server URL is intentionally non-routable. Use the BA With Love API Lab to exercise the example without network requests."
+  },
+  "servers": [
+    {
+      "url": "https://ba-with-love.invalid",
+      "description": "Documentation only. Run requests in the offline API Lab."
+    }
+  ],
+  "paths": {
+    "/menu": {
+      "get": {
+        "summary": "Read the sample menu",
+        "responses": {
+          "200": {
+            "description": "Menu items",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["id", "name", "priceVnd"],
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "priceVnd": {
+                        "type": "integer"
+                      }
+                    }
+                  }
+                },
+                "example": [
+                  {
+                    "id": "tea-01",
+                    "name": "Ô long sữa",
+                    "priceVnd": 39000
+                  },
+                  {
+                    "id": "tea-02",
+                    "name": "Trà đào",
+                    "priceVnd": 35000
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders": {
+      "get": {
+        "summary": "List orders in the current lab session",
+        "security": [
+          {
+            "demoToken": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Session orders",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Order"
+                  }
+                },
+                "example": []
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid demo token",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["code"],
+                  "properties": {
+                    "code": {
+                      "const": "DEMO_TOKEN_REQUIRED"
+                    }
+                  }
+                },
+                "example": {
+                  "code": "DEMO_TOKEN_REQUIRED"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create an order in the current lab session",
+        "security": [
+          {
+            "demoToken": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["itemId", "quantity"],
+                "properties": {
+                  "itemId": {
+                    "type": "string",
+                    "enum": ["tea-01", "tea-02"]
+                  },
+                  "quantity": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 10
+                  }
+                }
+              },
+              "example": {
+                "itemId": "tea-01",
+                "quantity": 1
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Order created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Order"
+                },
+                "example": {
+                  "id": "MOCK-1",
+                  "itemId": "tea-01",
+                  "quantity": 1
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Malformed JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["code"],
+                  "properties": {
+                    "code": {
+                      "const": "INVALID_JSON"
+                    }
+                  }
+                },
+                "example": {
+                  "code": "INVALID_JSON"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid demo token",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["code"],
+                  "properties": {
+                    "code": {
+                      "const": "DEMO_TOKEN_REQUIRED"
+                    }
+                  }
+                },
+                "example": {
+                  "code": "DEMO_TOKEN_REQUIRED"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid item or quantity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["code", "fields"],
+                  "properties": {
+                    "code": {
+                      "const": "INVALID_ORDER"
+                    },
+                    "fields": {
+                      "type": "object",
+                      "required": ["itemId", "quantity"],
+                      "properties": {
+                        "itemId": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "quantity": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "code": "INVALID_ORDER",
+                  "fields": {
+                    "itemId": ["tea-01", "tea-02"],
+                    "quantity": "1–10, integer"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Order": {
+        "type": "object",
+        "required": ["id", "itemId", "quantity"],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "itemId": {
+            "type": "string",
+            "enum": ["tea-01", "tea-02"]
+          },
+          "quantity": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10
+          }
+        }
+      }
+    },
+    "securitySchemes": {
+      "demoToken": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "Use demo-tea in the API Lab. This is a fictional token."
+      }
+    }
+  }
+}
