@@ -1,0 +1,89 @@
+.rabbit-mascot {
+  --rabbit-fur: #dff8e8;
+  --rabbit-outline: #46836d;
+  position: relative;
+  display: block;
+  flex: none;
+  justify-self: center;
+  width: 1.08em;
+  height: 1.42em;
+  font-size: clamp(4.6rem, 10vw, 7.2rem);
+}
+
+.rabbit-head {
+  position: absolute;
+  inset: auto 0.04em 0.04em;
+  display: block;
+  height: 0.896em;
+  background: var(--rabbit-fur);
+  border: max(1px, 0.026em) solid var(--rabbit-outline);
+  border-radius: 52% 53% 45% 46%;
+  box-shadow: 0 0.078em 0 #27684e33;
+  transform: rotate(7deg);
+}
+
+.rabbit-ear {
+  position: absolute;
+  top: -0.39em;
+  left: 0.2em;
+  width: 0.217em;
+  height: 0.47em;
+  border: max(1px, 0.026em) solid var(--rabbit-outline);
+  border-radius: 60% 55% 36% 41%;
+  background: var(--rabbit-fur);
+  transform: rotate(-15deg);
+}
+
+.rabbit-ear-right {
+  left: 0.548em;
+  transform: rotate(19deg);
+}
+
+.rabbit-ear::after {
+  content: "";
+  position: absolute;
+  inset: 17% 22% 13%;
+  background: #fac3d5;
+  border-radius: 50%;
+}
+
+.rabbit-face {
+  position: absolute;
+  top: 0.33em;
+  display: flex;
+  justify-content: center;
+  gap: 0.208em;
+  width: 100%;
+}
+
+.rabbit-face b {
+  width: max(1px, 0.052em);
+  height: max(1px, 0.07em);
+  background: #245f4b;
+  border-radius: 50%;
+  box-shadow: 0 0.087em #f4a9c4;
+}
+
+.rabbit-face em {
+  position: absolute;
+  top: 0.07em;
+  width: 0.07em;
+  height: 0.043em;
+  border-radius: 50%;
+  background: #e988a6;
+}
+
+.rabbit-book {
+  position: absolute;
+  inset: auto 0.13em -0.026em;
+  height: 0.287em;
+  border: max(1px, 0.017em) solid #307754;
+  border-radius: 0.069em 0.069em 0.113em 0.113em;
+  background: linear-gradient(90deg, #9ad8b7 49%, #307754 50%, #b4e7cb 52%);
+}
+
+@media (max-width: 31rem) {
+  .rabbit-mascot {
+    font-size: clamp(3.15rem, 16vw, 4.25rem);
+  }
+}

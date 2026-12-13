@@ -1,0 +1,72 @@
+:root {
+  font-family: ui-rounded, system-ui, sans-serif;
+  color: var(--text);
+  background: var(--base);
+  line-height: 1.5;
+  --text: #163c31;
+  --muted: #355e51;
+  --base: #d9f1e6;
+  --panel: #e8f8ef;
+  --line: #a7cebd;
+  --accent: #14614b;
+  --accent-text: #e8f8ef;
+  --soft: #cceedd;
+  --hero-end: #a9e1c9;
+}
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+  padding: 0 clamp(1rem, 4vw, 2.5rem) 3rem;
+}
+.site-header {
+  max-width: 66rem;
+  margin-inline: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-block: 1rem;
+}
+.site-header strong {
+  font-size: 1.25rem;
+}
+button {
+  min-height: 44px;
+  font: inherit;
+  font-weight: 650;
+  color: inherit;
+  background: var(--panel);
+  border: 1px solid var(--accent);
+  padding: 0.35rem 0.65rem;
+  border-radius: 0.6rem;
+}
+button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+button,
+summary {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+h1 {
+  margin: 0;
+  font-size: clamp(1.75rem, 5vw, 3.25rem);
+  line-height: 1.12;
+}
+.slogan {
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+.journey-lesson + .journey-lesson {
+  margin-top: 0.4rem;
+}
